@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Blockly-Build-Create-Play?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Blockly-Build-Create-Play/total?style=flat-square" alt="Downloads" /></p>
 
-**Blockly** — Build. Create. Play. Endless Worlds.
+**Blockly** — 構築。創造。プレイ。無限の世界。
 
-[**⬇ Download Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/blockly)
+[**⬇ Blockly APK をダウンロード**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/blockly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Blockly banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Intuitive Building Tools:** Construct easily using colorful blocks and powerful creation systems.
-- **Real-Time Multiplayer:** Play, collaborate, and build directly with your friends.
-- **Community Exploration:** Create, share, and explore user-generated worlds.
-- **Daily Challenges:** Complete new themed prompts and unlock unique items for your builds.
-- **Free to Explore:** Build and design inside a completely open ecosystem.
+- **直感的なビルディングツール:** カラフルなブロックと強力な作成システムを使って簡単に構築できます。
+- **- リアルタイム対戦：:** 友達と直接プレイしたり、協力したり、一緒に作ったりしましょう。
+- **コミュニティの探索:** ユーザーが作成したワールドを作成、共有、探索しましょう。
+- **デイリーチャレンジ:** 新しいテーマのプロンプトを完了して、建築用のユニークなアイテムをアンロックしましょう。
+- **自由に探索:** 完全にオープンなエコシステム内で構築・設計できます。
 
 ## インストール方法
 

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Blockly-Build-Create-Play?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Blockly-Build-Create-Play/total?style=flat-square" alt="Downloads" /></p>
 
-**Blockly** — Build. Create. Play. Endless Worlds.
+**Blockly** — Строить. Создавать. Играть. Бесконечные миры.
 
-[**⬇ Download Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [Сайт](https://wireonweblabs.netlify.app/app/blockly)
+[**⬇ Скачать Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [Сайт](https://wireonweblabs.netlify.app/app/blockly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Blockly banner" />
@@ -22,11 +22,11 @@
 
 ## Возможности
 
-- **Intuitive Building Tools:** Construct easily using colorful blocks and powerful creation systems.
-- **Real-Time Multiplayer:** Play, collaborate, and build directly with your friends.
-- **Community Exploration:** Create, share, and explore user-generated worlds.
-- **Daily Challenges:** Complete new themed prompts and unlock unique items for your builds.
-- **Free to Explore:** Build and design inside a completely open ecosystem.
+- **Интуитивные строительные инструменты:** Легко стройте, используя красочные блоки и мощные системы творчества.
+- **Мультиплеер в реальном времени:** Играйте, сотрудничайте и стройте напрямую с друзьями.
+- **Исследование сообщества:** Создавайте, делитесь и исследуйте миры, созданные пользователями.
+- **Ежедневные испытания:** Выполняйте новые тематические задания и открывайте уникальные предметы для своих сборок.
+- **Бесплатно для изучения:** Создавайте и проектируйте внутри полностью открытой экосистемы.
 
 ## Как установить
 

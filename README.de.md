@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Blockly-Build-Create-Play?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Blockly-Build-Create-Play/total?style=flat-square" alt="Downloads" /></p>
 
-**Blockly** — Build. Create. Play. Endless Worlds.
+**Blockly** — Bauen. Erstellen. Spielen. Endlose Welten.
 
-[**⬇ Download Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [Webseite](https://wireonweblabs.netlify.app/app/blockly)
+[**⬇ Blockly APK herunterladen**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [Webseite](https://wireonweblabs.netlify.app/app/blockly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Blockly banner" />
@@ -22,11 +22,11 @@
 
 ## Funktionen
 
-- **Intuitive Building Tools:** Construct easily using colorful blocks and powerful creation systems.
-- **Real-Time Multiplayer:** Play, collaborate, and build directly with your friends.
-- **Community Exploration:** Create, share, and explore user-generated worlds.
-- **Daily Challenges:** Complete new themed prompts and unlock unique items for your builds.
-- **Free to Explore:** Build and design inside a completely open ecosystem.
+- **Intuitive Bauwerkzeuge:** Konstruieren Sie ganz einfach mit farbenfrohen Blöcken und leistungsstarken Erstellungssystemen.
+- **Echtzeit-Multiplayer:** Spielen, zusammenarbeiten und bauen Sie direkt mit Ihren Freunden.
+- **Community-Erkundung:** Erstellen, teilen und erkunden Sie benutzergenerierte Welten.
+- **Tägliche Herausforderungen:** Schließe neue thematische Eingabeaufforderungen ab und schalte einzigartige Gegenstände für deine Builds frei.
+- **Kostenlos zu erkunden:** Bauen und entwerfen Sie in einem völlig offenen Ökosystem.
 
 ## Installation
 
@@ -39,4 +39,4 @@
 
 Erstellt von [WireonwebLabs](https://wireonweblabs.netlify.app) · Support: wireonweblabs@gmail.com
 
-<sub>Schlüsselwörter: blockly, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Schlüsselwörter: blockig, Freizeit & Sport, Android-Spiele, mobiles Spielen, APK-Download</sub>

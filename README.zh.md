@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Blockly-Build-Create-Play?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Blockly-Build-Create-Play/total?style=flat-square" alt="Downloads" /></p>
 
-**Blockly** — Build. Create. Play. Endless Worlds.
+**Blockly** — 建造。创造。玩。无尽的世界。
 
-[**⬇ Download Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [官方网站](https://wireonweblabs.netlify.app/app/blockly)
+[**⬇ 下载 Blockly APK**](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases/download/v15/Blockly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Blockly-Build-Create-Play/releases) · [官方网站](https://wireonweblabs.netlify.app/app/blockly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Blockly banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Intuitive Building Tools:** Construct easily using colorful blocks and powerful creation systems.
-- **Real-Time Multiplayer:** Play, collaborate, and build directly with your friends.
-- **Community Exploration:** Create, share, and explore user-generated worlds.
-- **Daily Challenges:** Complete new themed prompts and unlock unique items for your builds.
-- **Free to Explore:** Build and design inside a completely open ecosystem.
+- **直观的构建工具:** 使用彩色块和强大的创作系统轻松构建。
+- **实时多人游戏:** 直接与您的朋友一起玩耍、协作和构建。
+- **社区探索:** 创建、共享和探索用户生成的世界。
+- **每日挑战:** 完成新的主题提示并为您的构建解锁独特的物品。
+- **免费探索:** 在完全开放的生态系统内构建和设计。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: blockly, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: 块状的, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>
